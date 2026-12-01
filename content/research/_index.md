@@ -7,8 +7,6 @@ description: "Introducing my research topics."
 
 Transportation networks wear down as they are used. Every trip uses up some capacity, such as a seat on a flight or space on a road, and as demand builds, the network gradually loses its ability to connect people. Classical robustness studies treat failure as something done to a network from outside, through random breakdowns or targeted attacks, and ignore how the network is used. I proposed a **path-based** mechanism of resource consumption, in which demand uses up capacity along entire routes rather than at isolated edges. This turns robustness into a question about use: how much demand can a network serve before it stops working, and how do travel patterns shape that collapse? The same perspective links robustness to efficiency. In the US air transportation system, for example, cooperation among airlines could let the existing network serve more travelers and better withstand disruptions. More broadly, this work offers a way to judge infrastructure by the demand it can sustain, which can guide how networks are designed, shared, and managed.
 
-![Schematic of shortest-path percolation](/papers/paper1/figure1.png)
-
 **Related work**
 
 - [Shortest-path percolation on scale-free networks](https://doi.org/10.1103/PhysRevE.113.014314). *Physical Review E* (2026).
